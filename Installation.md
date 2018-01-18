@@ -6,10 +6,9 @@ Second in the ino file please make sure to set your WiFI information and MQTT in
 
 Third set your settings to the following in the arduino IDE
 
-
+### IDE Settings
 Board: Generic ESP8266 (you have to have already added the ESP boards to the board manager)
 
-### IDE Settings
 Flash: DOUT (I had to use this setting or it did not work for me)
 
 Flash Size: 1M (64K SPIFFS)

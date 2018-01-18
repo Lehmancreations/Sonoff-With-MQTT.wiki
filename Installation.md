@@ -8,17 +8,29 @@ Third set your settings to the following in the arduino IDE
 
 
 Board: Generic ESP8266 (you have to have already added the ESP boards to the board manager)
+
 Flash: DOUT (I had to use this setting or it did not work for me)
+
 Flash Size: 1M (64K SPIFFS)
+
 Debug Port: Disabled
+
 Debug Level: None
+
 IwIP variant: v2 prebuilt
+
 Reset Method: ck
+
 Crystal Frequency: 26
+
 Flash Frequency: 40
+
 CPU Frequency: 80
+
 Upload Speed: 115200
+
 Port: What ever port you are using
+
 
 If you need to flash with FTDI the pinout is as follows with the yellow strip and LED facing you (led will be on your right yellow thing on the left) 
 

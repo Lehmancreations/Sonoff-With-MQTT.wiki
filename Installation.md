@@ -22,8 +22,8 @@ Port: What ever port you are using
 
 If you need to flash with FTDI the pinout is as follows with the yellow strip and LED facing you (led will be on your right yellow thing on the left) 
 
-FARTEST FROM YOU
-**
+**FARTHEST FROM YOU**
+
 GPIO 14
 
 GND
@@ -33,5 +33,5 @@ TX
 RX
 
 VCC (3.3) 
-**
-CLOSEST TO YOU
+
+**CLOSEST TO YOU**

@@ -1,4 +1,4 @@
-#How to Install
+# How to Install
 
 First make sure that your sonoff is flashable! Meaning make sure that you have your headers soldered in and that you have an FTDI adapter ( or have flashed it before and have the OTA on your current sketch)
 
@@ -21,10 +21,15 @@ Upload Speed: 115200
 Port: What ever port you are using
 
 If you need to flash with FTDI the pinout is as follows with the yellow strip and LED facing you (led will be on your right yellow thing on the left) 
+
 FARTEST FROM YOU
 
 GPIO 14
+
 GND
+
 TX
+
 RX
+
 VCC (3.3)

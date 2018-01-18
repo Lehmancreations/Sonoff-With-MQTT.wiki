@@ -31,7 +31,7 @@ Upload Speed: 115200
 
 Port: What ever port you are using
 
-
+### Pinout
 If you need to flash with FTDI the pinout is as follows with the yellow strip and LED facing you (led will be on your right yellow thing on the left) 
 
 **FARTHEST FROM YOU**

@@ -11,4 +11,7 @@ When the button is pressed it publishes a MQTT topic.
 The button is rate limited to 5 seconds between pushes.
 The button by default does not turn on and off the relay. If you want to do that you need to be watching for the button topic in your OpenHAB or Node-Red server.
 
+If you want to chat with us on gitter about this software click the badge below. Please submit any issues you find to <a href="https://github.com/Lehmancreations/Sonoff-With-MQTT/issues">the github repository</a>
+
+[![Join the chat at https://gitter.im/Sonoff-With-MQTT/Lobby](https://badges.gitter.im/Sonoff-With-MQTT/Lobby.svg)](https://gitter.im/Sonoff-With-MQTT/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 

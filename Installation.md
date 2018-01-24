@@ -32,7 +32,7 @@ Upload Speed: 115200
 Port: What ever port you are using
 
 ### Pinout
-If you need to flash with FTDI the pinout is as follows with the yellow strip and LED facing you (led will be on your right yellow thing on the left) 
+If you need to flash with FTDI the pinout is as follows with the yellow strip and LED facing you (led will be on your right yellow thing on the left). To put the sonoff into program mode you need to hold the button down when there is not power supplied to vcc and then put power on vcc and then you can let up on the button. At this point the sonoff is ready to flash.
 
 **FARTHEST FROM YOU**
 

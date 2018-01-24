@@ -7,7 +7,7 @@ Second in the ino file please make sure to set your WiFI information and MQTT in
 Third set your settings to the following in the arduino IDE
 
 ### IDE Settings
-Board: Generic ESP8266 (you have to have already added the ESP boards to the board manager)
+Board: Generic ESP8266 (you have to have already added the ESP boards to the board manager. The url is http://arduino.esp8266.com/stable/package_esp8266com_index.json)
 
 Flash: DOUT (I had to use this setting or it did not work for me)
 

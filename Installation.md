@@ -2,7 +2,7 @@
 
 First make sure that your sonoff is flashable! Meaning make sure that you have your headers soldered in and that you have an FTDI adapter ( or have flashed it before and have the OTA on your current sketch)
 
-Second in the ino file please make sure to set your WiFi information and MQTT information and comment out the line that imports credentials.h. If you want use a file that has your credentials in it please create a file called credentials.h and then copy the lines that define the WiFi SID and password to that file. I use credentials.h so I don't have my credentials in the sketch when I upload it to github. You do not need to use a credential file and that's fine however you will want to comment out the line that includes the file, and then un-comment the lines that declare the WiFi info and the MQTT info. If you have any questions on this please chat with me on gitter
+Second in the ino file please make sure to set your WiFi information and MQTT information and comment out the line that imports credentials.h. If you want use a file that has your credentials in it please create a file called credentials.h and then copy the lines that define the WiFi SID and password to that file. I use credentials.h so I don't have my credentials in the sketch when I upload it to github. You do not need to use a credential file and that's fine however you will want to comment out the line that includes the file, and then un-comment the lines that declare the WiFi info and the MQTT info. If you have any questions on this please chat with me on Gitter.
 
 Third set your settings to the following in the arduino IDE
 

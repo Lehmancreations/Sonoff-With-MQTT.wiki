@@ -1,7 +1,9 @@
 # Welcome to the Sonoff-With-MQTT wiki!  
 This software is the software that I use in my smart home for my Sonoff devices.
 
-When running this on your own device make sure to set the WIFI username and password and the MQTT IP address and user name and password.
+When you first power up the sonoff it will blink the LED slow while trying to connect to a previously saved wifi. When it can not find that Wifi it will blink fast and go into AP mode.
+In AP mode look on your computer or smart phone for a WiFi network that is the same name of the device. Connect to it. It should redirect you (captive portal style) to the config page.
+If not open your browser and go to http://192.168.4.1 here you will be able to configure your Wifi and MQTT settings. Once saved it will reboot and connect to your network. 
 
 There is a MQTT topic that turns on and off the relay. 
 There is a MQTT topic that turns on and off the LED.

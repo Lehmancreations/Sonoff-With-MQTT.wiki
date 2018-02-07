@@ -1,6 +1,6 @@
 # How to Install
 
-**First** make sure that your sonoff is flashable! Meaning make sure that you have your headers soldered in and that you have an FTDI adapter ( or have flashed it before and have the OTA on your current sketch)
+**First** make sure that your sonoff is flashable! Meaning make sure that you have your headers soldered in and that you have an FTDI adapter (or have flashed it before and have the OTA on your current sketch)
 
 **Second** set your settings to the following in the arduino IDE
 
@@ -29,7 +29,7 @@ Upload Speed: 115200
 
 Port: What ever port you are using
 
-***Third*** Flash the device (you will need to hold the button down when giving power if using FTDI cable and)
+***Third*** Flash the device (you will need to hold the button down when giving power if using FTDI cable)
 
 ***Fourth*** Boot device. Your device will first try and connect to any saved wifi it has if it fails it will go into AP mode and you should look on your laptop for a wifi network named the same name as your device. Join it and go to a website(since this is captive portal style it should take you to the correct page when you try to go to any other). Once on the page fill out your wifi and your MQTT information. The device will boot up and join the network. 
 

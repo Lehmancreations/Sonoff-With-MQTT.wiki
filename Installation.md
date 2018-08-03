@@ -4,7 +4,7 @@
 
 **Second** set your settings to the following in the arduino IDE
 
-### IDE Settings
+### IDE Settings (Please make sure to use the 2.4.0 esp boards (new ver not working yet))
 Board: Generic ESP8266 (you have to have already added the ESP boards to the board manager. The url is http://arduino.esp8266.com/stable/package_esp8266com_index.json)
 
 Flash: DOUT (I had to use this setting or it did not work for me)
